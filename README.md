@@ -3,8 +3,7 @@ Sou estudante de Cinema e Audiovisual na ESPM. Este portfólio foi desenvolvido 
 
 Na seção Sobre mim, apresento minha trajetória e meu interesse por cinema, teatro e musicais. Em Projetos, reuni o curta-metragem RED, o curta experimental Overdose e a imagem produzida para um concurso de fotos em aula. Na seção Contato, estão meu e-mail institucional e meu perfil no GitHub.
 
-Portfólio publicado
-Acessar o portfólio no GitHub Pages: https://skwienhage.github.io/Portfolio/
+Acessar o portfólio publicado no GitHub Pages: https://skwienhage.github.io/Portfolio/
 
 Ferramentas de IA utilizadas
 - Codex no VS Code — apoio à edição e correção do código do site.
