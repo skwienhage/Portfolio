@@ -6,7 +6,7 @@ Na seção Sobre mim, apresento minha trajetória e meu interesse por cinema, te
 Acessar o portfólio publicado no GitHub Pages: https://skwienhage.github.io/Portfolio/
 
 
-Ferramentas de IA utilizadas
+Ferramentas de IA utilizadas:
 - Codex no VS Code — apoio à edição e correção do código do site.
 - ChatGPT — apoio na elaboração de prompts e na resolução de problemas de publicação no GitHub Pages.
 - Gemini — geração da imagem para o concurso de fotos, exibida na seção Projetos.
